@@ -6,7 +6,9 @@ Soy estudiante de ing de sistemas, me interesa mucho el tema de la cibersegurida
 
 
 ***
--
+-Santiago Martínez
+
+Soy estudiante de ingeniería de sistemas, me apasiona mucho el tema de inteligencia artificial y me gusta la buena improvisación.
 
 ***
 -
