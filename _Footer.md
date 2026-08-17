@@ -3,3 +3,12 @@
 El Sistema de Rutas Universitarias es una aplicación Android, cuyo objetivo es digitalizar el proceso de transporte universitario, desde la consulta y reserva de un cupo hasta el abordaje y seguimiento del vehículo en tiempo real para la universidad javeriana.
 
 Nuestro objetivo es digitalizar el proceso de transporte universitario y facilitar la interacción entre estudiantes, conductores y administradores.
+
+
+# Diagrama de casos de uso
+
+*To do*
+
+# Diagrama de clases 
+
+*To do*
