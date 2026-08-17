@@ -12,7 +12,7 @@
 # Diagrama de clases 
 
 *To do*
-
-#Enlace de la presentación de la propuesta
+ 
+# Enlace de la presentación de la propuesta
 
 ### https://www.canva.com/design/DAHRMh_ykzM/waWEY7IXYKLnXTAZXK1FLg/edit
