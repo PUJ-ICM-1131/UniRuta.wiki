@@ -10,7 +10,7 @@ La presentación contiene el planteamiento del problema, la propuesta de soluci�
 
 ### Presentación en Canva
 
-[[Ver presentación en Canva](ENLACE_CANVA)](https://canva.link/83oi4sdhoy2g14k)
+(ENLACE_CANVA)](https://canva.link/83oi4sdhoy2g14k)
 
 ### Presentación en PDF
 
