@@ -10,7 +10,7 @@ La presentaci처n contiene el planteamiento del problema, la propuesta de soluci�
 
 ### Presentaci처n en Canva
 
-[Ver presentaci처n en Canva](ENLACE_CANVA)
+[[Ver presentaci처n en Canva](ENLACE_CANVA)](https://canva.link/83oi4sdhoy2g14k)
 
 ### Presentaci처n en PDF
 
