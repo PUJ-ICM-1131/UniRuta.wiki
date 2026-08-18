@@ -13,7 +13,7 @@
 
 
  
-<img width="4000" height="450" alt="image" src="https://github.com/user-attachments/assets/e68bc859-0043-4261-8b85-b64b9d92a639" />
+<img width="4000" height="600" alt="image" src="https://github.com/user-attachments/assets/e68bc859-0043-4261-8b85-b64b9d92a639" />
 
 
 # Enlace de la presentación de la propuesta
