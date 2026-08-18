@@ -1,3 +1,59 @@
-Welcome to the Mandao wiki!
+# UniRuta
+
+### Sistema de Rutas Universitarias
+
+**Equipo:** Grupo Bavaria  
+**Proyecto:** UniRuta  
+**Asignatura:** Computación Móvil
+
+---
+
+## Sobre UniRuta
+
+UniRuta propone un sistema de rutas universitarias apoyado por una aplicación móvil Android desarrollada en Kotlin.
+
+La solución busca centralizar la consulta de rutas y recorridos, la disponibilidad de cupos, la reserva anticipada, la confirmación de pagos, el abordaje mediante pase digital QR y el seguimiento del vehículo en tiempo real.
+
+El sistema está orientado a facilitar la interacción entre estudiantes, conductores y administradores durante todo el proceso, desde la reserva de un cupo hasta la finalización del recorrido.
+
+---
+
+# Nuestro equipo
+
+## Nicolás Perdigón
+
+<!-- FOTO DE NICOLÁS -->
+
+Soy estudiante de ing de sistemas, me interesa mucho el tema de la ciberseguridad, me interesa aprender y descubrir cosas nuevas siempre.
+
+---
+
+## Santiago Martínez
+
+<!-- FOTO DE SANTIAGO -->
+
+Soy estudiante de ingeniería de sistemas, me apasiona mucho el tema de inteligencia artificial y me gusta la buena improvisación.
+
+---
+
+## Luis Diaz
+
+<!-- FOTO DE LUIS -->
+
+Soy estudiante de ingeniería de sistemas, me interesa los temas de iot me gusta el microfutbol y aprender junto a compañeros.
+
+---
+
+## David Orjuela
+
+<!-- FOTO DE DAVID -->
+
+[ESCRIBIR AQUÍ MI MINI BIOGRAFÍA]
+
+---
+
+## Material del proyecto
+
+La propuesta inicial, presentación y diagramas del proyecto se encuentran disponibles en la página de **[Entregables](Entregables)**.
 
 
