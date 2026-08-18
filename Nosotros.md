@@ -48,7 +48,7 @@ Soy estudiante de ingeniería de sistemas, me interesa los temas de iot me gusta
 
 <!-- FOTO DE DAVID -->
 
-[ESCRIBIR AQUÍ MI MINI BIOGRAFÍA]
+Soy estudiante de ingeniería de sistemas, me interesa la ciberseguridad, redes, inteligencia artificial y el aprender constantemente como avanza la sociedad tecnológicamente
 
 ---
 
