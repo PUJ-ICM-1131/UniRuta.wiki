@@ -14,7 +14,7 @@ La presentación contiene el planteamiento del problema, la propuesta de soluci�
 
 ### Presentación en PDF
 
-[Descargar presentación en PDF](ENLACE_PDF)
+[Equipo Bavaria - UniRuta - Presentacion.pdf](https://github.com/user-attachments/files/31165673/Equipo.Bavaria.-.UniRuta.-.Presentacion.pdf)
 
 ---
 
@@ -41,7 +41,6 @@ El diagrama representa las principales entidades del mundo del problema y sus re
 <img width="1020" height="991" alt="Diagrama de Clases UniRuta" src="https://github.com/user-attachments/assets/58962050-cea1-4363-a500-05cd0cd0fdea" />
 
 ---
-
 
 ## Historias de Usuario
 
