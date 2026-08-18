@@ -46,7 +46,7 @@ Soy estudiante de ingeniería de sistemas, me interesa los temas de iot me gusta
 
 ## David Orjuela
 
-
+<img width="279" height="425" alt="David Orjuela" src="https://github.com/user-attachments/assets/0b0974ec-b0b3-40ad-86f6-8c3be232dcb5" />
 
 Soy estudiante de ingeniería de sistemas, me interesa la ciberseguridad, redes, machine learning y el aprender constantemente como avanza la sociedad tecnológicamente
 
@@ -55,6 +55,7 @@ Soy estudiante de ingeniería de sistemas, me interesa la ciberseguridad, redes,
 ## Material del proyecto
 
 La propuesta inicial, presentación y diagramas del proyecto se encuentran disponibles en la página de **[Entregables](Entregables)**.
+
 
 
 
