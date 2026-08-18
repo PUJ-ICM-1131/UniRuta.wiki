@@ -30,7 +30,7 @@ Soy estudiante de ing de sistemas, me interesa mucho el tema de la cibersegurida
 
 ## Santiago Martínez
 
-<!-- FOTO DE SANTIAGO -->
+<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/86bdaab3-591e-4559-a0a2-48ece51cc650" />
 
 Soy estudiante de ingeniería de sistemas, me apasiona mucho el tema de inteligencia artificial y me gusta la buena improvisación.
 
