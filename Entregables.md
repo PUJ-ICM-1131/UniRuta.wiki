@@ -22,7 +22,7 @@ La presentación contiene el planteamiento del problema, la propuesta de soluci�
 
 Documento consolidado con la descripción del proyecto, propuesta de valor, alcance, estudio inicial y Lean Canvas.
 
-[Consultar propuesta de UniRuta](ENLACE_DOCUMENTO)
+[UniRuta Grupo Bavaria - Propuesta.pdf](https://github.com/user-attachments/files/31162384/UniRuta.Grupo.Bavaria.-.Propuesta.pdf)
 
 ---
 
