@@ -13,7 +13,7 @@
 
 *To do*
  
-<img width="4000" height="600" alt="User Management and Payment-2026-08-18-004406" src="https://github.com/user-attachments/assets/c05fe69f-cc87-48a3-98ec-041eb0b438d7" />
+<img width="4000" height="450" alt="User Management and Payment-2026-08-18-004406" src="https://github.com/user-attachments/assets/c05fe69f-cc87-48a3-98ec-041eb0b438d7" />
 
 # Enlace de la presentación de la propuesta
 
