@@ -46,7 +46,7 @@ Soy estudiante de ingeniería de sistemas, me interesa los temas de iot me gusta
 
 ## David Orjuela
 
-<img width="384" height="512" alt="David Orjuela" src="https://github.com/user-attachments/assets/9a10ef82-81a3-4792-8ad8-af39031ec725" />
+
 
 Soy estudiante de ingeniería de sistemas, me interesa la ciberseguridad, redes, machine learning y el aprender constantemente como avanza la sociedad tecnológicamente
 
