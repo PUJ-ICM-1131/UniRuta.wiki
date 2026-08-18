@@ -12,7 +12,7 @@ Soy estudiante de ingeniería de sistemas, me apasiona mucho el tema de intelige
 
 ***
 
-<img width="178" height="237" alt="image" src="https://github.com/user-attachments/assets/d8a52f8b-da2e-41fe-8ae8-b1a7d49c68ca" />
+<img width="130" height="150" alt="image" src="https://github.com/user-attachments/assets/d8a52f8b-da2e-41fe-8ae8-b1a7d49c68ca" />
 
 -Luis Diaz
 
