@@ -8,6 +8,6 @@
 ### El sistema está orientado a facilitar la interacción entre estudiantes, conductores y administradores durante todo el proceso, desde la reserva de un cupo hasta la finalización del recorrido.
 
 ---
-* Equipo ()
+* Equipo (https://github.com/PUJ-ICM-1131/Mandao/wiki/Nosotros)
 * Documentación ()
  
