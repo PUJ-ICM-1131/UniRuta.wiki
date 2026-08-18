@@ -11,4 +11,6 @@ Soy estudiante de ing de sistemas, me interesa mucho el tema de la cibersegurida
 Soy estudiante de ingeniería de sistemas, me apasiona mucho el tema de inteligencia artificial y me gusta la buena improvisación.
 
 ***
--liui
+-Luis Diaz
+
+Soy estudiante de ingeniería de sistemas, me interesa los temas de iot me gusta el microfutbol y aprender junto a compañeros 
