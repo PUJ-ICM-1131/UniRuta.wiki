@@ -38,10 +38,9 @@ El diagrama representa las principales funcionalidades de UniRuta y la interacci
 
 El diagrama representa las principales entidades del mundo del problema y sus relaciones.
 
-<!-- ARRASTRAR AQUÍ LA IMAGEN DEL DIAGRAMA DE CLASES -->
+<img width="1020" height="991" alt="Diagrama de Clases UniRuta" src="https://github.com/user-attachments/assets/58962050-cea1-4363-a500-05cd0cd0fdea" />
 
 ---
-
 
 
 ## Historias de Usuario
