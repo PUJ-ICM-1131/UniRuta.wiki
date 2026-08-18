@@ -22,7 +22,7 @@ El sistema está orientado a facilitar la interacción entre estudiantes, conduc
 
 ## Nicolás Perdigón
 
-<!-- FOTO DE NICOLÁS -->
+<img width="300" height="350" alt="aaa" src="https://github.com/user-attachments/assets/a3d95e31-010e-4ad5-a697-013158d8d2a2" />
 
 Soy estudiante de ing de sistemas, me interesa mucho el tema de la ciberseguridad, me interesa aprender y descubrir cosas nuevas siempre.
 
