@@ -1,4 +1,4 @@
-### 📚 Documentación
+### Documentación
 
 - [Home](Home)
 - [Entregables](Entregables)
