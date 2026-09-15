@@ -1,9 +1,9 @@
-### Documentación
+## Documentación
 
-- [Home](Home)
-- [Entregables](Entregables)
-- [Diseño](Diseño)
-- [Desarrollo](https://github.com/PUJ-ICM-1131/Mandao)
+### - [Home](Home)
+### -  [Entregables](Entregables)
+### - [Diseño](Diseño)
+### - [Desarrollo](https://github.com/PUJ-ICM-1131/Mandao)
 
 
 ---
