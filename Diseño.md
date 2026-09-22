@@ -35,3 +35,8 @@ Link canva *https://canva.link/2t2r9uqdyaynxt4*
 <img width="330" height="560" alt="6" src="https://github.com/user-attachments/assets/a23acb36-0743-4c14-845f-bd84b919a055" />
  
 - Medios de pago y deudas pendientes
+***
+## Administrador
+<img width="330" height="500" alt="imagen" src="https://github.com/user-attachments/assets/6d048147-caaa-41f6-93e6-6a0211acb3e8" />
+
+- Edicion de rutas de administrador
