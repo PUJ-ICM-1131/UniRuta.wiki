@@ -30,7 +30,7 @@ Documento consolidado con la descripción del proyecto, propuesta de valor, alca
 
 El diagrama representa las principales funcionalidades de UniRuta y la interacción de los actores Estudiante, Conductor y Administrador.
 
-<img width="1117" height="1311" alt="image" src="https://github.com/user-attachments/assets/3d734bf3-2ed8-4441-a658-8713537f5ac8" />
+<img width="1117" height="1250" alt="image" src="https://github.com/user-attachments/assets/e4026852-504e-40f0-867d-5afa6651e416" />
 
 ---
 
