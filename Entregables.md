@@ -30,7 +30,7 @@ Documento consolidado con la descripción del proyecto, propuesta de valor, alca
 
 El diagrama representa las principales funcionalidades de UniRuta y la interacción de los actores Estudiante, Conductor y Administrador.
 
-<img width="1102" height="1176" alt="Diagrama de Casos de Uso Uniruta" src="https://github.com/user-attachments/assets/5ba68366-f565-4540-b89f-4bf69f40a2cb" />
+<img width="1117" height="1311" alt="image" src="https://github.com/user-attachments/assets/3d734bf3-2ed8-4441-a658-8713537f5ac8" />
 
 ---
 
@@ -38,7 +38,7 @@ El diagrama representa las principales funcionalidades de UniRuta y la interacci
 
 El diagrama representa las principales entidades del mundo del problema y sus relaciones.
 
-<img width="1020" height="991" alt="Diagrama de Clases UniRuta" src="https://github.com/user-attachments/assets/58962050-cea1-4363-a500-05cd0cd0fdea" />
+<img width="1650" height="1016" alt="image" src="https://github.com/user-attachments/assets/6347c0d8-05f6-42df-8d86-13ce81b9e8ec" />
 
 ---
 
