@@ -1,5 +1,5 @@
 # Entregables — UniRuta
-(Actualizado 23/10/26)
+(Actualizado 22/11/26 Entrega Final)
 
 En esta página se encuentra el material correspondiente a la propuesta inicial del proyecto UniRuta.
 
